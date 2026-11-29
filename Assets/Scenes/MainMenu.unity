@@ -455,19 +455,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2692358846466056803, guid: 6596b91c1f6e74f44b8d3859ee5cdace, type: 3}
       propertyPath: levels.Array.data[3].timeLimit
-      value: 180
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 2692358846466056803, guid: 6596b91c1f6e74f44b8d3859ee5cdace, type: 3}
       propertyPath: levels.Array.data[4].timeLimit
-      value: 180
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 2692358846466056803, guid: 6596b91c1f6e74f44b8d3859ee5cdace, type: 3}
       propertyPath: levels.Array.data[0].minBoidsToCapture
-      value: 5
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 2692358846466056803, guid: 6596b91c1f6e74f44b8d3859ee5cdace, type: 3}
       propertyPath: levels.Array.data[1].minBoidsToCapture
-      value: 10
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 2692358846466056803, guid: 6596b91c1f6e74f44b8d3859ee5cdace, type: 3}
+      propertyPath: levels.Array.data[2].minBoidsToCapture
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 2692358846466056803, guid: 6596b91c1f6e74f44b8d3859ee5cdace, type: 3}
       propertyPath: levels.Array.data[3].minBoidsToCapture
