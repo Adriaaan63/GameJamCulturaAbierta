@@ -10,17 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: SpawnSpeed4
+  m_Name: 2.Miedo
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: Como Conejos
-  description: "Ante el \xE9xito del programa, la direcci\xF3n ha decidido retirar
-    todas las restricciones reproductivas. Se recomienda a los empleados no hacer
-    preguntas y mantener las f\xE1bricas abiertas las 24 horas. \n\nEfecto: Aumenta
-    considerablemente la frecuencia de aparici\xF3n de ni\xF1os. \r\n"
+  displayName: Trauma infantil
+  description: "Tras numerosas quejas, la direcci\xF3n ha decidido implementar un
+    programa de exposici\xF3n prolongada al estr\xE9s. Los resultados son prometedores,
+    aunque los participantes se niegan a repetir. \n\nEfecto: Los ni\xF1os tardan
+    a\xFAn m\xE1s en alcanzar el p\xE1nico y huir. \r\n"
   icon: {fileID: 0}
+  cost: 5
   effects:
-  - stat: 1
-    value: 2.5
+  - stat: 4
+    value: 0.6
   unlockedAtStart: 0
   prerequisites:
-  - {fileID: 11400000, guid: ebf03fdd7c0a5994a99b39be08eff777, type: 2}
+  - {fileID: 11400000, guid: b4b6f4a65bfa30441bb0bbe84ae0e852, type: 2}

@@ -10,17 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: ProcessRate1
+  m_Name: 1.Miedo
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: 'Donde cabe uno, caben dos I '
-  description: "Tras detectar peque\xF1as demoras en el servicio de recogida, la
-    direcci\xF3n ha decidido agilizar el embarque. Se ruega a los pasajeros que no
-    se entretengan y pasen al fondo. \n\nEfecto: Aumenta nuevamente la cantidad de
-    ni\xF1os absorbidos por segundo. \r\n"
+  displayName: Piel de gallina
+  description: "Nuestro departamento de Recursos Humanos ha detectado que algunos
+    de nuestros peque\xF1os colaboradores presentan s\xEDntomas de nerviosismo ante
+    la presencia del Sacamantecas. \n\nEfecto: Los ni\xF1os tardan m\xE1s en alcanzar
+    el p\xE1nico y huir. \r\n"
   icon: {fileID: 0}
+  cost: 5
   effects:
-  - stat: 3
-    value: 1.5
+  - stat: 4
+    value: 0.8
   unlockedAtStart: 0
   prerequisites:
-  - {fileID: 11400000, guid: fcbeb591010157243b57cd05253f3233, type: 2}
+  - {fileID: 11400000, guid: b95cf1753a64d974189ef6295f8709f9, type: 2}

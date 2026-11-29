@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: Miedo3
+  m_Name: 3.Miedo
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
   displayName: "El miedo es psicol\xF3gico"
   description: "Un exhaustivo estudio interno ha concluido que el miedo es una construcci\xF3n

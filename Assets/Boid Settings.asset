@@ -34,12 +34,12 @@ MonoBehaviour:
   idleWalkTime: {x: 2, y: 5}
   idleStopTime: {x: 1.5, y: 4}
   idleCohesionWeight: 0.3
-  fearRiseRate: 0.35
+  baseFearRiseRate: 0.35
   fearFallRate: 0.25
   calmDownTime: 3
   panicFearThreshold: 0.7
   panicMinBoidsInBeam: 0
-  panicDuration: 4
+  panicDuration: 3
   panicDurationVariation: 0.25
   panicSpeed: 9
   panicSteerWeight: 5

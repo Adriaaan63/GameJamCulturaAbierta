@@ -10,17 +10,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: Miedo2
+  m_Name: 2.Linterna
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: Trauma infantil
-  description: "Tras numerosas quejas, la direcci\xF3n ha decidido implementar un
-    programa de exposici\xF3n prolongada al estr\xE9s. Los resultados son prometedores,
-    aunque los participantes se niegan a repetir. \n\nEfecto: Los ni\xF1os tardan
-    a\xFAn m\xE1s en alcanzar el p\xE1nico y huir. \r\n"
+  displayName: Bien clarito
+  description: "Los primeros resultados han sido prometedores, pero todav\xEDa quedan
+    demasiados rincones oscuros.\n\nEfecto: Aumenta moderadamente el tama\xF1o del
+    cono de luz.\r\n "
   icon: {fileID: 0}
+  cost: 5
   effects:
-  - stat: 4
-    value: 0.6
+  - stat: 0
+    value: 1.5
   unlockedAtStart: 0
   prerequisites:
-  - {fileID: 11400000, guid: b4b6f4a65bfa30441bb0bbe84ae0e852, type: 2}
+  - {fileID: 11400000, guid: 43e86201bdbc44e798d8f9f28c384a2b, type: 2}
