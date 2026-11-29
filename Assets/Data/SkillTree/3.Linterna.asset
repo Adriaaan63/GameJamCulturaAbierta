@@ -10,17 +10,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: SpawnSpeed1
+  m_Name: 3.Linterna
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: Fertilidad Asistida
-  description: "Con el fin de garantizar un suministro constante de materia prima,
-    la direcci\xF3n ha puesto en marcha un ambicioso programa de fomento de la natalidad.
-    Porque sin ni\xF1os no hay futuro. Ni jab\xF3n.\n\nEfecto: Desbloquea la generaci\xF3n
-    de ni\xF1os durante la noche. \r\n"
+  displayName: "Faro de la perdici\xF3n"
+  description: "Ante el \xE9xito de la campa\xF1a, la direcci\xF3n ha decidido eliminar
+    definitivamente las zonas de sombra. Si puede verse desde el espacio, tambi\xE9n
+    puede verse desde el carruaje. \n\nEfecto: Aumenta considerablemente el tama\xF1o
+    del cono de luz. \r\n"
   icon: {fileID: 0}
   effects:
-  - stat: 1
-    value: 1.2
+  - stat: 0
+    value: 2
   unlockedAtStart: 0
   prerequisites:
-  - {fileID: 11400000, guid: 9f3518c52dd18be4dbd25163ae022ec2, type: 2}
+  - {fileID: 11400000, guid: 6fb1e7ee7bf2e91449e3843ee8bcd634, type: 2}

@@ -10,17 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: Linterna3
+  m_Name: 3.SpawnSpeed
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: "Faro de la perdici\xF3n"
-  description: "Ante el \xE9xito de la campa\xF1a, la direcci\xF3n ha decidido eliminar
-    definitivamente las zonas de sombra. Si puede verse desde el espacio, tambi\xE9n
-    puede verse desde el carruaje. \n\nEfecto: Aumenta considerablemente el tama\xF1o
-    del cono de luz. \r\n"
+  displayName: Baby Boom
+  description: "Nuestra campa\xF1a de incentivos a la natalidad ha superado todas
+    las expectativas. Los expertos hablan de una explosi\xF3n demogr\xE1fica. Nosotros
+    preferimos llamarlo crecimiento sostenible. \n\nEfecto: Aumenta moderadamente
+    la frecuencia de aparici\xF3n de ni\xF1os. \r\n"
   icon: {fileID: 0}
+  cost: 10
   effects:
-  - stat: 0
-    value: 2
+  - stat: 1
+    value: 3
   unlockedAtStart: 0
   prerequisites:
-  - {fileID: 11400000, guid: 6fb1e7ee7bf2e91449e3843ee8bcd634, type: 2}
+  - {fileID: 11400000, guid: 78680bb4a3e7fda478c45b90aa2e5bb7, type: 2}

@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: Sacamantecas
+  m_Name: 0.Fertilidad
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
   displayName: El milagro de la vida
   description: "En nuestro compromiso con la sostenibilidad, trabajamos exclusivamente

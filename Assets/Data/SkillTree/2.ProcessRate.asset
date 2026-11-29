@@ -10,18 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: ProcessRate4
+  m_Name: 2.ProcessRate
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: Donde cabe uno, caben dos IV
-  description: "Tras a\xF1os de investigaci\xF3n, la direcci\xF3n ha llegado a una
-    conclusi\xF3n hist\xF3rica: los l\xEDmites de capacidad son una construcci\xF3n
-    social. El departamento de prevenci\xF3n de riesgos laborales ha sido disuelto
-    por falta de productividad.\n\nEfecto: Aumenta al m\xE1ximo la cantidad de ni\xF1os
-    que el carruaje absorbe por segundo.  \r\n"
+  displayName: 'Donde cabe uno, caben dos II '
+  description: "Los resultados del nuevo sistema de embarque han sido excelentes.
+    La direcci\xF3n ha decidido eliminar las pausas entre pasajeros. El concepto
+    de espacio personal queda pendiente de revisi\xF3n.\n\nEfecto: Aumenta nuevamente
+    la cantidad de ni\xF1os absorbidos por segundo. \r\n"
   icon: {fileID: 0}
+  cost: 5
   effects:
   - stat: 3
-    value: 3
+    value: 2
   unlockedAtStart: 0
   prerequisites:
   - {fileID: 11400000, guid: be3372f8fee0aa441ad800c8204a68db, type: 2}

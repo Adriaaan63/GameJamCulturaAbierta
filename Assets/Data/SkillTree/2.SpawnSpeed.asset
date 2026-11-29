@@ -10,17 +10,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: Miedo1
+  m_Name: 2.SpawnSpeed
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: Piel de gallina
-  description: "Nuestro departamento de Recursos Humanos ha detectado que algunos
-    de nuestros peque\xF1os colaboradores presentan s\xEDntomas de nerviosismo ante
-    la presencia del Sacamantecas. \n\nEfecto: Los ni\xF1os tardan m\xE1s en alcanzar
-    el p\xE1nico y huir. \r\n"
+  displayName: Familia Numerosa
+  description: "La direcci\xF3n ha aprobado nuevas ayudas para las familias numerosas.
+    Las solicitudes se han disparado y nuestro departamento de suministros ya se
+    est\xE1 frotando las manos.\n\nEfecto: Aumenta ligeramente la frecuencia de aparici\xF3n
+    de ni\xF1os. \r\n"
   icon: {fileID: 0}
+  cost: 5
   effects:
-  - stat: 4
-    value: 0.8
+  - stat: 1
+    value: 2
   unlockedAtStart: 0
   prerequisites:
-  - {fileID: 11400000, guid: b95cf1753a64d974189ef6295f8709f9, type: 2}
+  - {fileID: 11400000, guid: bea4c28f5a2f6fd4baf30161365ed0fb, type: 2}

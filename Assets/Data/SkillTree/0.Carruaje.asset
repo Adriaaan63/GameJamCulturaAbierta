@@ -10,12 +10,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 019d61f6bfc2943d3b9ae3dda362f3a2, type: 3}
-  m_Name: Linterna
+  m_Name: 0.Carruaje
   m_EditorClassIdentifier: Assembly-CSharp::SkillData
-  displayName: "H\xE1gase la luz "
-  description: "Todo negocio de \xE9xito necesita una visi\xF3n clara de futuro.
-    Por ello, la direcci\xF3n ha aprobado la adquisici\xF3n de una linterna de \xFAltima
-    generaci\xF3n. \n\nEfecto: Desbloquea el uso de la linterna. \r\n"
+  displayName: 'Transporte escolar '
+  description: "Con el objetivo de garantizar un servicio de recogida infantil eficiente,
+    la direcci\xF3n ha puesto a disposici\xF3n de sus empleados una moderna flota
+    de carruajes. Rogamos a los pasajeros que mantengan los brazos y las piernas
+    dentro del veh\xEDculo.\n\nEfecto: Desbloquea el uso del carruaje para entregar
+    ni\xF1os. \r\n "
   icon: {fileID: 0}
   effects: []
   unlockedAtStart: 1
