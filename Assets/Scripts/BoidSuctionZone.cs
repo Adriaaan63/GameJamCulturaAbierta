@@ -17,6 +17,8 @@ public class BoidSuctionZone : MonoBehaviour
     [SerializeField] private float baseProcessRate = 1f;
     private float processRate = 1f;
 
+    [SerializeField] private ParticleSystem bubbleParticles;
+    
     [Header("Debug")]
     [SerializeField] private int capturedCount = 0;
     [SerializeField] private int processedCount = 0;
@@ -76,6 +78,8 @@ public class BoidSuctionZone : MonoBehaviour
     public static event System.Action<BoidSuctionZone> OnAnyBoidProcessed;
     public void OnBoidProcessed()
     {
+        bubbleParticles.Play();
+        SoundManager.Instance.PlaySFX("burbujas");
         TotalScore++;
         OnAnyBoidProcessed?.Invoke(this);
     }

@@ -3,16 +3,17 @@ using UnityEngine;
 
 public class BookMenuController : MonoBehaviour
 {
-    [Tooltip("Arrastra aquí TODOS los paneles que pueden aparecer a la derecha")]
+    [Tooltip("Arrastra aquï¿½ TODOS los paneles que pueden aparecer a la derecha")]
     [SerializeField] private List<GameObject> paginasDerecha;
 
     public void MostrarPagina(GameObject paginaAEncender)
     {
-        // Apaga todas las páginas registradas excepto la que acabas de pedir
+        // Apaga todas las pï¿½ginas registradas excepto la que acabas de pedir
         foreach (GameObject pagina in paginasDerecha)
         {
             if (pagina != null)
             {
+                SoundManager.Instance.PlaySFX("click");
                 pagina.SetActive(pagina == paginaAEncender);
             }
         }
@@ -27,5 +28,20 @@ public class BookMenuController : MonoBehaviour
                 pagina.SetActive(false);
             }
         }
+    }
+    
+    public static void SetMasterVolume(float value)
+    {
+        SoundManager.SetMasterVolume(value);
+    }
+
+    public  void SetMusicVolume(float value)
+    {
+        SoundManager.Instance.SetMusicVolume(value);
+    }
+
+    public  void SetSFXVolume(float value)
+    {
+        SoundManager.Instance.SetSFXVolume(value);
     }
 }

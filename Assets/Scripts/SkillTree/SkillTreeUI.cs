@@ -20,6 +20,7 @@ public class SkillTreeUI : MonoBehaviour
     [SerializeField] private TextMeshProUGUI skillNameText;
     [SerializeField] private TextMeshProUGUI skillStatusAndReqText;
     [SerializeField] private TextMeshProUGUI skillDescriptionText;
+    [SerializeField] private TextMeshProUGUI currencyText;
 
     [Header("Appearance")]
     [SerializeField] private Color unlockedColor = new(0.95f, 0.7f, 0.2f);
@@ -47,6 +48,9 @@ public class SkillTreeUI : MonoBehaviour
     
     public static event System.Action<StatEffect> EffectApplied;
 
+    // Permite que otros scripts (GameManager) emitan un efecto: un evento estático no se puede invocar desde fuera.
+    public static void ApplyEffect(StatEffect e) => EffectApplied?.Invoke(e);
+
     private void Start()
     {
         if (panel == null)
@@ -64,10 +68,16 @@ public class SkillTreeUI : MonoBehaviour
             }
             nodes.Add(node);
             node.Init(this);
-            if (node.Skill.unlockedAtStart)
+
+            var gm = GameManager.Instance;
+            if (gm != null)
             {
-                //unlocked.Add(node.Skill);
-                Unlock(node.Skill);
+                if (node.Skill.unlockedAtStart) gm.GrantSkill(node.Skill);
+                if (gm.Owns(node.Skill)) unlocked.Add(node.Skill);   // solo estado visual, no emite efectos
+            }
+            else if (node.Skill.unlockedAtStart)
+            {
+                unlocked.Add(node.Skill);   // probando la escena del árbol sin GameManager
             }
         }
 
@@ -77,6 +87,7 @@ public class SkillTreeUI : MonoBehaviour
             else Debug.LogWarning($"SkillTreeUI: line '{line.name}' is missing From or To", line);
         }
 
+        UpdateCurrencyText(GameManager.Instance != null ? GameManager.Instance.Currency : 0);
         Refresh();
         ShowDetails(null);
         panel.SetActive(startOpen);
@@ -87,12 +98,19 @@ public class SkillTreeUI : MonoBehaviour
     {
         toggleAction.performed += OnTogglePerformed;
         toggleAction.Enable();
+        if (GameManager.Instance != null) GameManager.Instance.CurrencyChanged += UpdateCurrencyText;
     }
 
     private void OnDisable()
     {
         toggleAction.performed -= OnTogglePerformed;
         toggleAction.Disable();
+        if (GameManager.Instance != null) GameManager.Instance.CurrencyChanged -= UpdateCurrencyText;
+    }
+
+    private void UpdateCurrencyText(int value)
+    {
+        if (currencyText != null) currencyText.text = value.ToString();
     }
 
     private void ApplyPause()
@@ -122,14 +140,16 @@ public class SkillTreeUI : MonoBehaviour
 
     public void TryUnlock(SkillData skill)
     {
-        if (GetState(skill) != SkillState.Available)
+        var gm = GameManager.Instance;
+        if (GetState(skill) != SkillState.Available || gm == null || !gm.TrySpend(skill.cost))
         {
-            ShowDetails(skill);
+            ShowDetails(skill);   // aquí se puede poner un sonido de "no puedes"
             return;
         }
 
-        //unlocked.Add(skill);
-        Unlock(skill);
+        unlocked.Add(skill);
+        gm.GrantSkill(skill);
+        SoundManager.Instance?.PlaySFX("click");
         Refresh();
         ShowDetails(skill);
     }
@@ -166,10 +186,14 @@ public class SkillTreeUI : MonoBehaviour
                 _ => Colored("Bloqueada", lockedTextColor)
             };
 
+            bool canPay = GameManager.Instance != null && GameManager.Instance.Currency >= skill.cost;
+            string cost = Colored($"Coste: {skill.cost}", canPay ? availableTextColor : missingRequirementColor);
+            string line = GetState(skill) == SkillState.Unlocked ? status : $"{status}  -  {cost}";
+
             string reqText = RequirementsText(skill);
             skillStatusAndReqText.text = string.IsNullOrEmpty(reqText)
-                ? status
-                : $"{status}  �  {reqText}";
+                ? line
+                : $"{line}  -  {reqText}";
         }
 
         if (skillDescriptionText != null)
@@ -219,12 +243,6 @@ public class SkillTreeUI : MonoBehaviour
         SkillState.Available => availableC,
         _ => lockedC
     };
-    
-    private void Unlock(SkillData skill)
-    {
-        if (!unlocked.Add(skill)) return;
-        foreach (var effect in skill.effects) EffectApplied?.Invoke(effect);
-    }
     
     public void Close()
     {

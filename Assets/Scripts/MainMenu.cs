@@ -10,17 +10,19 @@ public class MainMenu : MonoBehaviour
 
     public void LoadGame()
     {
-        SceneManager.LoadScene(1);
+        SoundManager.Instance.PlaySFX("click");
+        GameManager.Instance.StartGame();
     }
     
     public void ExitGame()
     {
+        SoundManager.Instance.PlaySFX("click");
         Application.Quit();
-        Debug.Log("adios");
     }
 
     public void OpenSettings()
     {
+        SoundManager.Instance.PlaySFX("click");
         SceneManager.LoadScene(2);
     }
     // Update is called once per frame

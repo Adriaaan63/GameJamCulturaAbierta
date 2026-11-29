@@ -297,6 +297,7 @@ public class PlayerMovement : MonoBehaviour
     {
         if (value.isPressed && flashlight != null)
         {
+            if(Time.timeScale==1f)SoundManager.Instance.PlaySFX("linterna");
             flashlight.active = !flashlight.active;
         }
     }
@@ -305,6 +306,6 @@ public class PlayerMovement : MonoBehaviour
     {
         if (!debugAim || Time.time < nextDebugTime) return;
         nextDebugTime = Time.time + 1f;
-        Debug.Log("[Flashlight aim] " + message, this);
+        //Debug.Log("[Flashlight aim] " + message, this);
     }
 }
