@@ -140,3 +140,4 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
 .idea/
+Build/

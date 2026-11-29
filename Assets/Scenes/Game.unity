@@ -69408,7 +69408,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3322922043836484119, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
       propertyPath: m_text
-      value: 'Puntos: 10/10'
+      value: 'Puntos: 0'
       objectReference: {fileID: 0}
     - target: {fileID: 3322922043836484119, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
       propertyPath: m_margin.z
