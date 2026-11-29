@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 
 public class BoidManager : MonoBehaviour {
+    
+    public static BoidManager Instance { get; private set; }
 
     const int threadGroupSize = 1024;
 
@@ -44,6 +46,13 @@ public class BoidManager : MonoBehaviour {
 
     void Awake()
     {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
         //Pre-alojamos buffers y la pool de golpe al arrancar
         boidDataBuffer = new BoidData[poolSize];
         computeBuffer = new ComputeBuffer(poolSize, BoidData.Size);
@@ -250,7 +259,7 @@ public class BoidManager : MonoBehaviour {
         if (averageBeamFear < settings.panicFearThreshold) {
             return;
         }
-
+        SoundManager.Instance.PlaySFX("panico",  0.1f, 0.1f);
         // Demasiada presion: todos los boids del haz salen corriendo.
         Vector3 sharedDirection = RandomFlatDirection ();
         for (int i = 0; i < beamBoids.Count; i++) {

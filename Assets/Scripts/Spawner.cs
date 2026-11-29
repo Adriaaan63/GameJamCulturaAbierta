@@ -43,7 +43,7 @@ public class Spawner : MonoBehaviour
     {
         if (boidManager == null)
         {
-            boidManager = FindFirstObjectByType<BoidManager>();
+            boidManager = BoidManager.Instance;
         }
 
         timeRemaining = spawnRate;

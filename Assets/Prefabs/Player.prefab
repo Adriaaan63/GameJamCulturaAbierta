@@ -313,7 +313,7 @@ MonoBehaviour:
   flashlightPivot: {fileID: 0}
   aimTurnSpeed: 720
   debugAim: 1
-  flashlight: {fileID: 0}
+  flashlight: {fileID: 2072509383906662303}
 --- !u!1 &2830831549749204707
 GameObject:
   m_ObjectHideFlags: 0

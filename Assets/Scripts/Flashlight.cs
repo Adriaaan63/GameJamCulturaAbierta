@@ -296,16 +296,15 @@ public class Flashlight : MonoBehaviour {
 
     void OnEffect(StatEffect e)
     {
-        Debug.Log("entrado a oneffect");
         if (e.stat == StatType.Flashlight)
         {
-            Debug.Log("halfAngle="+halfAngle);
             halfAngle = baseHalfAngle*e.value;
             range = baseRange*Mathf.Max(e.value/2,1);
-            Debug.Log("halfAngle="+halfAngle);
         }
     }
     
-    void OnEnable ()  => SkillTreeUI.EffectApplied += OnEffect;
+    void OnEnable (){ SkillTreeUI.EffectApplied += OnEffect;}
     void OnDisable () => SkillTreeUI.EffectApplied -= OnEffect;
+
+    private void Start()=>boidManager = BoidManager.Instance;
 }

@@ -9,6 +9,9 @@ public class SkillData : ScriptableObject
     [TextArea(2, 4)] public string description;
     public Sprite icon;
     
+    [Header("Shop")]
+    [Min(0)] public int cost = 10;
+
     [Header("Effects")]
     public List<StatEffect> effects = new();
 

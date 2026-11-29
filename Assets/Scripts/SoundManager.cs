@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
 public class SoundManager : MonoBehaviour
 {
@@ -14,8 +15,8 @@ public class SoundManager : MonoBehaviour
     }
     
     [Header("Audio Sources")]
-    [SerializeField]private AudioSource musicSource;
-    [SerializeField]private AudioSource sfxSource;
+    [SerializeField]private  AudioSource musicSource;
+    [SerializeField]private  AudioSource sfxSource;
 
     [Header("Audios")] 
     public List<EntradaSonido> SFXs;
@@ -54,11 +55,13 @@ public class SoundManager : MonoBehaviour
         }
     }
 
-    public void PlaySFX(string clipName, float volMultiplier = 1f)
+    public void PlaySFX(string clipName, float volMultiplier = 1f, float pitchVariation = 0f, float volVariation = 0f)
     {
-        if (clipName == null || !soundFXs.ContainsKey(clipName) || sfxSource == null) return;
+        if (clipName == null || sfxSource == null || !soundFXs.TryGetValue(clipName, out var sfx)) return;
 
-        sfxSource.PlayOneShot(soundFXs[clipName], Mathf.Clamp01(volMultiplier));
+        sfxSource.pitch = 1f + UnityEngine.Random.Range(-pitchVariation, pitchVariation);
+        float vol = volMultiplier * (1f + UnityEngine.Random.Range(-volVariation, volVariation));
+        sfxSource.PlayOneShot(sfx, Mathf.Clamp01(vol));
     }
 
     public void PlayMusic(string trackName, bool loop = true)
@@ -67,25 +70,25 @@ public class SoundManager : MonoBehaviour
         AudioClip track = musicTracks[trackName];
 
         if (musicSource.clip == track && musicSource.isPlaying) return;
-
+        Debug.Log("play "+trackName);
         musicSource.clip = track;
         musicSource.loop = loop;
         musicSource.Play();
     }
     
-    public void SetMasterVolume(float value)
+    public static void SetMasterVolume(float value)
     {
         AudioListener.volume = Mathf.Clamp01(value);
         Debug.Log(AudioListener.volume+"master");
     }
 
-    public void SetMusicVolume(float value)
+    public  void SetMusicVolume(float value)
     {
         if (musicSource != null) musicSource.volume = Mathf.Clamp01(value);
-        Debug.Log(musicSource.volume+"music");
+        Debug.Log($"music={musicSource.volume} playing={musicSource.isPlaying} instance={GetEntityId()} esLaInstancia={(this == Instance)}", this);
     }
 
-    public void SetSFXVolume(float value)
+    public  void SetSFXVolume(float value)
     {
         if (sfxSource != null) sfxSource.volume = Mathf.Clamp01(value);
         Debug.Log(sfxSource.volume+"sfx");

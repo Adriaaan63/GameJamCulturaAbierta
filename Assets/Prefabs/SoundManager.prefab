@@ -45,7 +45,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -174,7 +174,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.987364
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -315,6 +315,12 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: edbb9b719bc6a114995c60013d13c2b3, type: 3}
   - id: perder
     clip: {fileID: 8300000, guid: 82098931f59d5594bbc6a8d242ed492d, type: 3}
+  - id: burbujas
+    clip: {fileID: 8300000, guid: 49ad8e5c247443647a59ad9c2a8f4de3, type: 3}
+  - id: linterna
+    clip: {fileID: 8300000, guid: a994daea8329864478dbfaf9560badc7, type: 3}
+  - id: panico
+    clip: {fileID: 8300000, guid: bb0ea4bb1c7ca484188b755c067583e3, type: 3}
   Tracks:
   - id: smbh
     clip: {fileID: 8300000, guid: c02ad577d599f884b8d2eee797719aa7, type: 3}
