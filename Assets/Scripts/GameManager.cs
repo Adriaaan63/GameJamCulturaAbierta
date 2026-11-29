@@ -80,6 +80,47 @@ public class GameManager : MonoBehaviour
     [SerializeField] private float comboTimer = 3f;
     [SerializeField] private float comboWindow = 2;
     [SerializeField] private float comboMultiplier = 2;
+
+    [Header("Currency")]
+    [Tooltip("Cuánta moneda se gana por cada punto conseguido en la noche.")]
+    [SerializeField] private float currencyPerPoint = 1f;
+    [SerializeField] private int currency;
+    // Skills compradas, en orden de compra (el orden importa porque cada efecto asigna el valor).
+    private readonly List<SkillData> ownedSkills = new List<SkillData>();
+
+    public int Currency => currency;
+    public event System.Action<int> CurrencyChanged;
+
+    public void AddCurrency(int amount)
+    {
+        currency += amount;
+        CurrencyChanged?.Invoke(currency);
+    }
+
+    public bool TrySpend(int amount)
+    {
+        if (amount > currency) return false;
+        currency -= amount;
+        CurrencyChanged?.Invoke(currency);
+        return true;
+    }
+
+    public bool Owns(SkillData skill) => ownedSkills.Contains(skill);
+
+    // Marca la skill como comprada y emite sus efectos (una sola vez).
+    public void GrantSkill(SkillData skill)
+    {
+        if (ownedSkills.Contains(skill)) return;
+        ownedSkills.Add(skill);
+        foreach (var effect in skill.effects) SkillTreeUI.ApplyEffect(effect);
+    }
+
+    private void ResetProgress()
+    {
+        currency = 0;
+        ownedSkills.Clear();
+        CurrencyChanged?.Invoke(currency);
+    }
     
     
     // Se ejecuta en el editor al cambiar un valor del Inspector:
@@ -135,6 +176,7 @@ public class GameManager : MonoBehaviour
 
     public void StartGame()
     {
+        ResetProgress();   // partida nueva = sin moneda ni skills
         LoadLevel(0);
     }
 
@@ -181,6 +223,11 @@ public class GameManager : MonoBehaviour
         playing = true;
         onCaptureProgress?.Invoke(captured, Level.MinBoidsToCapture);
         onNightProgress?.Invoke(0f);
+
+        // La escena del juego es nueva (valores base): reaplica las skills ya compradas.
+        foreach (var skill in ownedSkills)
+            foreach (var effect in skill.effects)
+                SkillTreeUI.ApplyEffect(effect);
     }
 
     private void OnBoidCaptured(BoidSuctionZone zone)
@@ -207,6 +254,7 @@ public class GameManager : MonoBehaviour
     private void EndLevel(EndSettings end)
     {
         playing = false;
+        AddCurrency(Mathf.RoundToInt(captured * currencyPerPoint));   // puntuación -> moneda
         end.onTriggered?.Invoke();
         StartCoroutine(RunAfter(end));
     }
