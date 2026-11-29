@@ -69370,6 +69370,74 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 362246090}
+    - target: {fileID: 1503121231689066461, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 959.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2004323279917447234, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2004323279917447234, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2004323279917447234, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2004323279917447234, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 368
+      objectReference: {fileID: 0}
+    - target: {fileID: 2533156932194530359, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2533156932194530359, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2018357781}
+    - target: {fileID: 2533156932194530359, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetMusicVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 2533156932194530359, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: BookMenuController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3322922043836484119, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_text
+      value: 'Puntos: 10/10'
+      objectReference: {fileID: 0}
+    - target: {fileID: 3322922043836484119, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_margin.z
+      value: -60.698593
+      objectReference: {fileID: 0}
+    - target: {fileID: 3322922043836484119, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518417981221330396, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518417981221330396, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2018357781}
+    - target: {fileID: 3518417981221330396, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetSFXVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 3518417981221330396, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: BookMenuController, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4590354673645962783, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 150
+      objectReference: {fileID: 0}
     - target: {fileID: 7115637261104661462, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -69454,9 +69522,28 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 362246090}
+    - target: {fileID: 9169858437698400612, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9169858437698400612, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2018357781}
+    - target: {fileID: 9169858437698400612, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetMasterVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 9169858437698400612, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: BookMenuController, Assembly-CSharp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1503121231689066461, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1547450115}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
 --- !u!224 &288973269 stripped
@@ -151831,6 +151918,11 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!224 &673717034 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1503121231689066461, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+  m_PrefabInstance: {fileID: 288973268}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &673790185
 Mesh:
   m_ObjectHideFlags: 0
@@ -518726,6 +518818,81 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!1 &1547450114
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1547450115}
+  - component: {fileID: 1547450117}
+  - component: {fileID: 1547450116}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1547450115
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547450114}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 673717034}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 299, y: 0}
+  m_SizeDelta: {x: 50, y: 50}
+  m_Pivot: {x: 0, y: 0.5}
+--- !u!114 &1547450116
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547450114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 3130e715dee89eb45b40d339a2287fb4, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1547450117
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547450114}
+  m_CullTransparentMesh: 1
 --- !u!43 &1547640161
 Mesh:
   m_ObjectHideFlags: 0
@@ -624315,6 +624482,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7803546649613299505, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
   m_PrefabInstance: {fileID: 288973268}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2018357781 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6494548320795789481, guid: cb991c1266aeec141a10fbbbb24e819b, type: 3}
+  m_PrefabInstance: {fileID: 288973268}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018357779}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47dd32083c0c09440b9f26f0bc1b5b3e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BookMenuController
 --- !u!43 &2018447913
 Mesh:
   m_ObjectHideFlags: 0
