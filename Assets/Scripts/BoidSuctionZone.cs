@@ -78,8 +78,6 @@ public class BoidSuctionZone : MonoBehaviour
     public static event System.Action<BoidSuctionZone> OnAnyBoidProcessed;
     public void OnBoidProcessed()
     {
-        bubbleParticles.Play();
-        SoundManager.Instance.PlaySFX("burbujas");
         TotalScore++;
         OnAnyBoidProcessed?.Invoke(this);
     }
@@ -88,6 +86,8 @@ public class BoidSuctionZone : MonoBehaviour
 
     public void OnBoidCaptured(Boid boid)
     {
+        bubbleParticles.Play();
+        SoundManager.Instance.PlaySFX("burbujas");
         capturedCount++;
         checkIntScore++;
         currentLoad += 1f;

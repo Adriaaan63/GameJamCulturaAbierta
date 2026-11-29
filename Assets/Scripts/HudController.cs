@@ -36,7 +36,7 @@ public class HUDController : MonoBehaviour
     private void Awake()
     {
         // Preparamos la plantilla una sola vez al inicio (ej. "Puntos: {0}")
-        formatTemplate = prefix + "{0}";
+        formatTemplate = prefix + "{0}/{1}";
         if (GameManager.Instance != null) GameManager.Instance.HUD = this;
     }
 
@@ -52,7 +52,7 @@ public class HUDController : MonoBehaviour
 
         isDirty = false;
         // Ahora el argumento 2 es un int/float, cero basura en memoria
-        scoreText.SetText(formatTemplate, pendingScore);
+        scoreText.SetText(formatTemplate, pendingScore, GameManager.Instance.MinBoidsToCapture);
     }
 
     public void SetProgress(float normalizedTime)
