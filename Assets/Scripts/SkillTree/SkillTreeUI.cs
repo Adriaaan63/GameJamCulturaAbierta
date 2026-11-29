@@ -169,7 +169,7 @@ public class SkillTreeUI : MonoBehaviour
             string reqText = RequirementsText(skill);
             skillStatusAndReqText.text = string.IsNullOrEmpty(reqText)
                 ? status
-                : $"{status}  •  {reqText}";
+                : $"{status}  ï¿½  {reqText}";
         }
 
         if (skillDescriptionText != null)
@@ -223,6 +223,7 @@ public class SkillTreeUI : MonoBehaviour
     private void Unlock(SkillData skill)
     {
         if (!unlocked.Add(skill)) return;
+        SoundManager.Instance.PlaySFX("click");
         foreach (var effect in skill.effects) EffectApplied?.Invoke(effect);
     }
     

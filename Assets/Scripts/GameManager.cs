@@ -133,7 +133,11 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    public void StartGame() => LoadLevel(0);
+    public void StartGame()
+    {
+        LoadLevel(0);
+    }
+
     public void GoToMainMenu()
     {
         StopAllCoroutines();
@@ -171,6 +175,7 @@ public class GameManager : MonoBehaviour
 
     private void BeginLevel()
     {
+        SoundManager.Instance.PlayMusic("mainTheme");
         captured = 0;
         timeRemaining = Level.TimeLimit;
         playing = true;
@@ -193,7 +198,6 @@ public class GameManager : MonoBehaviour
         if (comboTimer > 0)
         {
             captured += Mathf.CeilToInt(comboCount * comboMultiplier);
-            Debug.Log(captured);
         }
         
         onCaptureProgress?.Invoke(captured, Level.MinBoidsToCapture);

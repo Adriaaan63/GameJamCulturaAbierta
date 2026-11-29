@@ -499,6 +499,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2760072474883198980, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2760072474883198980, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -523,13 +527,21 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 4401873903485005788, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4401873903485005788, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4401873903485005788, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4401873903485005788, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8266655479453354589, guid: efb57f1ef2462aa4fa532be822892a2b, type: 3}
+      objectReference: {fileID: 1813475951}
     - target: {fileID: 4401873903485005788, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -547,13 +559,21 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5044388278485776567, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5044388278485776567, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5044388278485776567, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5044388278485776567, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8266655479453354589, guid: efb57f1ef2462aa4fa532be822892a2b, type: 3}
+      objectReference: {fileID: 1813475951}
     - target: {fileID: 5044388278485776567, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -659,6 +679,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 89d03d86446223c47a290c4792a5044f, type: 3}
+--- !u!114 &1813475951 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8266655479453354589, guid: efb57f1ef2462aa4fa532be822892a2b, type: 3}
+  m_PrefabInstance: {fileID: 1864585259}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b538b9d74212bc4d8bcfd1da84eb333, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
 --- !u!1001 &1864585259
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -707,6 +738,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8266655479453354589, guid: efb57f1ef2462aa4fa532be822892a2b, type: 3}
+      propertyPath: Tracks.Array.data[0].id
+      value: mainTheme
+      objectReference: {fileID: 0}
+    - target: {fileID: 8266655479453354589, guid: efb57f1ef2462aa4fa532be822892a2b, type: 3}
+      propertyPath: Tracks.Array.data[0].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: de7cd28be50555048811135ca5870cc9, type: 3}
     - target: {fileID: 8873082175743817577, guid: efb57f1ef2462aa4fa532be822892a2b, type: 3}
       propertyPath: m_Name
       value: SoundManager

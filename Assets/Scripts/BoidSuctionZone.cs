@@ -76,6 +76,7 @@ public class BoidSuctionZone : MonoBehaviour
     public static event System.Action<BoidSuctionZone> OnAnyBoidProcessed;
     public void OnBoidProcessed()
     {
+        SoundManager.Instance.PlaySFX("burbujas");
         TotalScore++;
         OnAnyBoidProcessed?.Invoke(this);
     }
