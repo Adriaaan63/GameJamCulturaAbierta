@@ -53,6 +53,9 @@ public class SoundManager : MonoBehaviour
                 musicTracks.Add(track.id, track.clip);
             }
         }
+        
+        SetSFXVolume(1f);
+        SetMusicVolume(0.5f);
     }
 
     public void PlaySFX(string clipName, float volMultiplier = 1f, float pitchVariation = 0f, float volVariation = 0f)
